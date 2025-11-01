@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courses — Beautiful Alternating Layout</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    :root {
+      --accent: #0d6efd;
+      --muted: #6c757d;
+      --radius: 18px;
+      --page-bg: #f8fafc;
+    }
+    body { background: var(--page-bg); font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    .hero { padding: 60px 0; }
+    .course-section { background: #fff; border-radius: var(--radius); box-shadow: 0 8px 25px rgba(0,0,0,0.05); transition: all 0.3s ease; }
+    .course-section:hover { transform: translateY(-5px); }
+    .course-img { width: 100%; border-radius: 12px; object-fit: cover; height: 100%; }
+    .info h3 { font-weight: 700; color: green; }
+    .info p.lead { color: var(--muted); }
+    .duration { color: rgb(182, 2, 116); font-weight: 600; margin-top: 8px; }
+    .badge-accent { background: var(--accent); color: #fff; padding: .4rem .8rem; border-radius: 999px; font-weight: 600; }
+    .features { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+    .feature { display: flex; align-items: center; gap: 6px; }
+    .feature .dot { width: 10px; height: 10px; background: var(--accent); border-radius: 50%; }
+
+
+    :root {
+      --accent: #0d6efd;
+      --muted: #6c757d;
+      --radius: 18px;
+      --page-bg: #f8fafc;
+    }
+    body { background: var(--page-bg); font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    .hero { padding: 60px 0; }
+    .course-section { background: #fff; border-radius: var(--radius); box-shadow: 0 8px 25px rgba(0,0,0,0.05); transition: all 0.3s ease; }
+    .course-section:hover { transform: translateY(-5px); }
+    .course-img { width: 100%; border-radius: 12px; object-fit: cover; height: 100%; }
+    .info h3 { font-weight: 700; color: green; }
+    .info p.lead { color: var(--muted); }
+    .duration { color: rgb(182, 2, 116); font-weight: 600; margin-top: 8px; }
+    .badge-accent { background: var(--accent); color: #fff; padding: .4rem .8rem; border-radius: 999px; font-weight: 600; }
+    .features { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+    .feature { display: flex; align-items: center; gap: 6px; }
+    .feature .dot { width: 10px; height: 10px; background: var(--accent); border-radius: 50%; }
+
+    /* ✅ Responsive fixes */
+    @media (max-width: 992px) {
+      .head_name p {
+        width: 90% !important;
+        margin: 15px auto !important;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav { flex-direction: column; align-items: center; gap: 10px; }
+      .menu a { display: block; margin: 5px 0; text-align: center; }
+      .lang { margin-top: 8px; }
+
+      .head_name h1 {
+        font-size: 28px;
+        text-align: center;
+      }
+
+      .course-section { padding: 20px; }
+      .info p.lead { font-size: 15px; text-align: justify; }
+      .features { justify-content: flex-start; }
+
+      .vv-wrap {
+        display: grid !important;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)) !important;
+        gap: 20px !important;
+        text-align: center;
+      }
+
+      .vv-cta h2 {
+        font-size: 22px !important;
+        text-align: center;
+      }
+
+      .vv-cta p {
+        font-size: 15px !important;
+        text-align: center;
+      }
+
+      .vv-cta a {
+        display: inline-block;
+        margin-top: 10px;
+      }
+
+      footer ul {
+        padding-left: 0;
+        list-style: none;
+      }
+
+      .vv-copy {
+        text-align: center;
+        font-size: 13px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .head_name p {
+        width: 95% !important;
+        margin-left: auto !important;
+      }
+
+      .head_name h1 {
+        font-size: 24px;
+      }
+
+      .info h3 {
+        font-size: 20px;
+      }
+
+      .btn {
+        width: 100%;
+        margin-bottom: 10px;
+      }
+
+      .course-img {
+        height: 240px;
+      }
+    }
+     @media (max-width: 767px) {
+      .order-mobile-1 { order: 1 !important; }
+      .order-mobile-2 { order: 2 !important; }
+    }
+  </style>
+</head>
+<body>
+   <header class="nav-wrap">
+    <div class="nav"> 
+      <div class="brand">
+        <a href="index.html">
+          <img src="image/logo.png" alt="" style="width: 80px; height: 40px;">
+        </a>
+      </div>
+
+      <nav class="menu" aria-label="Primary">
+        <a href="index.html">Testimonials ✨</a>
+        <a href="index.html">Courses</a>
+        <a href="index.html">Reviews</a>
+        <a href="index.html">FAQs</a>
+      </nav>
+
+      <div class="lang">
+  <span class="pill" id="english-btn">English</span>
+  <span class="pill" id="russian-btn">русский</span>
+</div>
+
+    </div>
+  </header>
+  <br> <br> <br>
+         <div class="head_name">
+            <h1 style="color: green;">Lorem, Ipsum Dolor.</h1> 
+            <p style="font-size: 14px; margin-top: 23px; width: 1000px; margin-left: 320px;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatem beatae eligendi non accusamus, nulla recusandae facilis culpa a, possimus ex ad nemo dolore, id nam quos laudantium corrupti molestias eaque!</p>
+
+         </div>
+  <main class="container my-5" id="courses" style="position: relative; top: -32px;">
+    <!-- Row 1: Left content, right image -->
+    <section class="row align-items-center mb-5">
+      <div class="col-md-6 order-mobile-2">
+        <div class="p-4 course-section">
+          <div class="info">
+            
+            <h3>Lorem ipsum dolor sit amet.</h3>
+            <p class="lead">Deep dive into ES6+, asynchronous patterns, and performance optimization. Project-focused with real-world examples. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium corrupti ratione qui. Velit cupiditate est voluptate magnam sed, mollitia itaque minima quam odio nesciunt veritatis. Repellat voluptates atque nihil sed! Quod dolorem, similique ex quas architecto inventore. Aliquid eius voluptatem  quis reprehenderit! Aspernatur, dolores fugiat.</p>
+            <p class="duration">⏱ Duration: 6 Weeks (Total 12 Lectures)</p>
+            <div class="features">
+              <div class="feature"><div class="dot"></div><div>Hands-on projects</div></div>
+              <div class="feature"><div class="dot"></div><div>Certificate</div></div>
+            </div>
+            <div class="mt-3">
+              <a class="btn btn-primary me-2" href="#">Enroll now</a>
+              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#jsScheduleModal">View schedule</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
+        <img src="image/image1.jpeg" class="course-img" alt="JavaScript">
+      </div>
+    </section>
+
+    <!-- Row 2: Left image, right content -->
+    <section class="row align-items-center mb-5">
+      <div class="col-md-6 order-mobile-1">
+        <img src="image/image1.jpeg" class="course-img" alt="UI UX">
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0 order-mobile-2">
+        <div class="p-4 course-section">
+          <div class="info">
+           
+            <h3>Pro &amp; Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+            <p class="lead">Learn user research, wireframing, and visual design. Build a complete portfolio-ready project. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure magnam nihil dolores non perspiciatis aliquam vero deleniti labore nam facere corrupti obcaecati, tenetur recusandae quos quam sapiente ullam ea perferendis ut nesciunt at distinctio repudiandae. At distinctio suscipit obcaecati nihil non officiis.</p>
+            <p class="duration">⏱ Duration: 8 Weeks (Total 16 Lectures)</p>
+            <div class="features">
+              <div class="feature"><div class="dot"></div><div>Portfolio project</div></div>
+              <div class="feature"><div class="dot"></div><div>Live critiques</div></div>
+            </div>
+            <div class="mt-3">
+              <a class="btn btn-primary me-2" href="#">Join class</a>
+              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#scheduleModal">View schedule</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- next page create the page  -->
+     <section class="row align-items-center mb-5">
+      <div class="col-md-6 order-mobile-2">
+        <div class="p-4 course-section">
+          <div class="info">
+            
+            <h3>Lorem ipsum dolor sit amet.</h3>
+            <p class="lead">Deep dive into ES6+, asynchronous patterns, and performance optimization. Project-focused with real-world examples. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium corrupti ratione qui. Velit cupiditate est voluptate magnam sed, mollitia itaque minima quam odio nesciunt veritatis. Repellat voluptates atque nihil sed! Quod dolorem, similique ex quas architecto inventore. Aliquid eius voluptatem  quis reprehenderit! Aspernatur, dolores fugiat.</p>
+            <p class="duration">⏱ Duration: 6 Weeks (Total 12 Lectures)</p>
+            <div class="features">
+              <div class="feature"><div class="dot"></div><div>Hands-on projects</div></div>
+              <div class="feature"><div class="dot"></div><div>Certificate</div></div>
+            </div>
+            <div class="mt-3">
+              <a class="btn btn-primary me-2" href="#">Enroll now</a>
+              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#jsScheduleModal">View schedule</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
+        <img src="image/image1.jpeg" class="course-img" alt="JavaScript">
+      </div>
+    </section>   
+
+    <section class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <img src="image/image1.jpeg" class="course-img" alt="UI UX">
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0">
+        <div class="p-4 course-section">
+          <div class="info">
+           
+            <h3>Pro &amp; Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+            <p class="lead">Learn user research, wireframing, and visual design. Build a complete portfolio-ready project. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure magnam nihil dolores non perspiciatis aliquam vero deleniti labore nam facere corrupti obcaecati, tenetur recusandae quos quam sapiente ullam ea perferendis ut nesciunt at distinctio repudiandae. At distinctio suscipit obcaecati nihil non officiis.</p>
+            <p class="duration">⏱ Duration: 8 Weeks (Total 16 Lectures)</p>
+            <div class="features">
+              <div class="feature"><div class="dot"></div><div>Portfolio project</div></div>
+              <div class="feature"><div class="dot"></div><div>Live critiques</div></div>
+            </div>
+            <div class="mt-3">
+              <a class="btn btn-primary me-2" href="#">Join class</a>
+              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#scheduleModal">View schedule</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> 
+
+
+
+    <!-- next page genrate  here the point  -->
+
+    <section class="row align-items-center mb-5">
+      <div class="col-md-6 order-mobile-2 ">
+        <div class="p-4 course-section">
+          <div class="info">
+            
+            <h3>Lorem ipsum dolor sit amet.</h3>
+            <p class="lead">Deep dive into ES6+, asynchronous patterns, and performance optimization. Project-focused with real-world examples. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium corrupti ratione qui. Velit cupiditate est voluptate magnam sed, mollitia itaque minima quam odio nesciunt veritatis. Repellat voluptates atque nihil sed! Quod dolorem, similique ex quas architecto inventore. Aliquid eius voluptatem  quis reprehenderit! Aspernatur, dolores fugiat.</p>
+            <p class="duration">⏱ Duration: 6 Weeks (Total 12 Lectures)</p>
+            <div class="features">
+              <div class="feature"><div class="dot"></div><div>Hands-on projects</div></div>
+              <div class="feature"><div class="dot"></div><div>Certificate</div></div>
+            </div>
+            <div class="mt-3">
+              <a class="btn btn-primary me-2" href="#">Enroll now</a>
+              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#jsScheduleModal">View schedule</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
+        <img src="image/image1.jpeg" class="course-img" alt="JavaScript">
+      </div>
+    </section>
+
+    <!-- Row 2: Left image, right content -->
+    <section class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <img src="image/image1.jpeg" class="course-img" alt="UI UX">
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0">
+        <div class="p-4 course-section">    
+          <div class="info">
+           
+            <h3>Pro &amp; Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+            <p class="lead">Learn user research, wireframing, and visual design. Build a complete portfolio-ready project. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure magnam nihil dolores non perspiciatis aliquam vero deleniti labore nam facere corrupti obcaecati, tenetur recusandae quos quam sapiente ullam ea perferendis ut nesciunt at distinctio repudiandae. At distinctio suscipit obcaecati nihil non officiis.</p>
+            <p class="duration">⏱ Duration: 8 Weeks (Total 16 Lectures)</p>
+            <div class="features">
+              <div class="feature"><div class="dot"></div><div>Portfolio project</div></div>
+              <div class="feature"><div class="dot"></div><div>Live critiques</div></div>
+            </div>
+            <div class="mt-3">
+              <a class="btn btn-primary me-2" href="#">Join class</a>
+              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#scheduleModal">View schedule</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal for JavaScript Schedule -->
+  <div class="modal fade" id="jsScheduleModal" tabindex="-1" aria-labelledby="jsScheduleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="jsScheduleModalLabel">Advanced JavaScript Course Schedule</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Lecture 1: ES6+ Syntax Deep Dive</li>
+            <li class="list-group-item">Lecture 2: Async/Await & Promises</li>
+            <li class="list-group-item">Lecture 3: DOM Manipulation Techniques</li>
+            <li class="list-group-item">Lecture 4: Fetch API & Axios</li>
+            <li class="list-group-item">Lecture 5: Modules & Bundlers</li>
+            <li class="list-group-item">Lecture 6: Debugging & Performance</li>
+            <li class="list-group-item">Lecture 7: Final Project Workshop</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal for UI/UX Schedule -->
+  <div class="modal fade" id="scheduleModal" tabindex="-1" aria-labelledby="scheduleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="scheduleModalLabel">UI &amp; UX Design Course Schedule</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Lecture 1: Introduction to Design Thinking</li>
+            <li class="list-group-item">Lecture 2: User Research & Personas</li>
+            <li class="list-group-item">Lecture 3: Wireframing Basics</li>
+            <li class="list-group-item">Lecture 4: Visual Design Principles</li>
+            <li class="list-group-item">Lecture 5: Prototyping in Figma</li>
+            <li class="list-group-item">Lecture 6: Usability Testing</li>
+            <li class="list-group-item">Lecture 7: Portfolio Preparation</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <footer class="vv-footer" style="background-image: url(./image/bgimage1.png);">
+  <!-- CTA -->
+  <div class="vv-cta">
+    <h2 style="color: white; font-weight: 700;">Ready to grow with us?</h2>
+    <p style="color: white;">If you're interested in learning, earning, and transforming your future with V&V, one of our advisors will guide you.</p>
+    <a href="#get-started" class="vv-btn" style="color: white;">Get started</a>
+  </div>
+
+  <!-- Footer content -->
+  <div class="vv-wrap">
+    <div class="col brand">
+      <img src="./image/logo.png" alt="" style="width: 100px; height: 50px;">
+    </div>
+
+    <div class="col">
+      <h4>COURSES</h4>
+      <ul>
+        <li><a href="#" style="font-size: 14.5px;">Entrepreneur Lite</a></li>
+        <li><a href="#"style="font-size: 14.5px;">Entrepreneur Pro</a></li>
+        <li><a href="#"style="font-size: 14.5px;">Mega Entrepreneur</a></li>
+      </ul>
+    </div>
+
+    <div class="col">
+      <h4>ABOUT</h4>
+      <ul>
+        <li><a href="about.html"style="font-size: 14.5px;">About Us</a></li>
+        <li><a href="#"style="font-size: 14.5px;">Our Mission</a></li>
+        <li><a href="#"style="font-size: 14.5px;">Our Story</a></li>
+        <li><a href="#"style="font-size: 14.5px;">Careers</a></li>
+        <li><a href="#"style="font-size: 14.5px; ">India–Russia Collaboration</a></li>
+      </ul>
+    </div>
+
+    <div class="col">
+      <h4>SUPPORT</h4>
+      <ul>
+        <li><a href="#"style="font-size: 14.5px;">FAQs</a></li>
+        <li><a href="#"style="font-size: 14.5px;">Contact Us</a></li> 
+        <li><a href="https://vandvagro.vandvagro.com/Auth/UserLogin"style="font-size: 14.5px;">Student Login</a></li>
+      </ul>
+    </div>
+
+    <div class="col">
+      <h4>LEGAL</h4>
+      <ul>
+        <li><a href="updatep.html"style="font-size: 14.5px;white-space:nowrap; ">Terms &amp; Conditions</a></li>
+         <li><a href="disclemer.html"style="font-size: 14.5px;">Disclaimer</a></li>
+          <li><a href="licence.html"style="font-size: 14.5px;">End User License</a></li>
+           <li><a href="refund.html"style="font-size: 14.5px;">Refund</a></li>
+      </ul>
+    </div>
+
+    <div class="col social">
+      <h4>FOLLOW US</h4>
+      <div class="icons">
+        <a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a aria-label="X" href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        <a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a aria-label="LinkedIn" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="vv-copy" style="color: white;">© 2025 V&V Agro Global LLP. All rights reserved</div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
