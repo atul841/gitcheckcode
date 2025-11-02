@@ -1,17 +1,22 @@
 <!doctype html>
 <html lang="hi">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Courses — Beautiful Alternating Layout</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-   <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link rel="stylesheet" href="css/style.css">
-  <style>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Courses — Beautiful Alternating Layout</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <style>
     :root {
       --accent: #0d6efd;
       --muted: #6c757d;
@@ -134,311 +139,781 @@
       .order-mobile-1 { order: 1 !important; }
       .order-mobile-2 { order: 2 !important; }
     }
+
+    .custom-points li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.8rem;
+  font-size: 18px;
+  color: #333;
+  flex-wrap: wrap;
+}
+
+.custom-points .left {
+  display: flex;
+  align-items: flex-start;
+  flex: 1;
+  min-width: 200px;
+}
+
+.custom-points .dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 10px;
+  margin-top: 7px;
+  background: linear-gradient(135deg, #114695, #00b4d8);
+  box-shadow: 0 0 6px rgba(15,107,241,0.3);
+}
+
+.custom-points .right {
+  white-space: nowrap;
+}
+
+.badge-pill {
+  background: linear-gradient(90deg, #ff29c6, #8f005f);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(15,107,241,0.25);
+}
+
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  background: #f9fafc;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.feature:hover {
+  background: linear-gradient(90deg, #0f6bf1, #00b4d8);
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.icon {
+  font-size: 1.3rem;
+  color: #0f6bf1;
+  transition: color 0.3s ease;
+}
+
+.feature:hover .icon {
+  color: #fff;
+}
+
+
   </style>
-</head>
-<body>
-   <header class="nav-wrap">
-    <div class="nav"> 
-      <div class="brand">
-        <a href="index.html">
-          <img src="image/logo.png" alt="" style="width: 80px; height: 40px;">
-        </a>
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <div class="nav">
+        <div class="brand">
+          <a href="index.html">
+            <img src="image/logo.png" alt style="width: 80px; height: 40px;">
+          </a>
+        </div>
+
+        <nav class="menu" aria-label="Primary">
+          <a href="index.html">Testimonials ✨</a>
+          <a href="index.html">Courses</a>
+          <a href="index.html">Reviews</a>
+          <a href="index.html">FAQs</a>
+        </nav>
+
+        <div class="lang">
+          <span class="pill" id="english-btn">English</span>
+          <span class="pill" id="russian-btn">русский</span>
+        </div>
+
       </div>
-
-      <nav class="menu" aria-label="Primary">
-        <a href="index.html">Testimonials ✨</a>
-        <a href="index.html">Courses</a>
-        <a href="index.html">Reviews</a>
-        <a href="index.html">FAQs</a>
-      </nav>
-
-      <div class="lang">
-  <span class="pill" id="english-btn">English</span>
-  <span class="pill" id="russian-btn">русский</span>
-</div>
+    </header>
+    <br> <br> <br>
+    <div class="head_name">
+      <h1 style="color: green;">V&V Digital Courses – Course Curriculum</h1>
+      <p
+        style="font-size: 14px; margin-top: 23px; width: 1000px; margin-left: 320px; color: black;">The V&V Digital Courses curriculum is designed to help you gain real-world skills through hands-on learning. Each module is carefully structured by industry experts to ensure you master key areas like digital marketing, web design, AI tools, and branding.</p>
 
     </div>
-  </header>
-  <br> <br> <br>
-         <div class="head_name">
-            <h1 style="color: green;">Lorem, Ipsum Dolor.</h1> 
-            <p style="font-size: 14px; margin-top: 23px; width: 1000px; margin-left: 320px;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatem beatae eligendi non accusamus, nulla recusandae facilis culpa a, possimus ex ad nemo dolore, id nam quos laudantium corrupti molestias eaque!</p>
+    <main class="container my-5" id="courses"
+      style="position: relative; top: -32px;">
+      <!-- Row 1: Left content, right image -->
+      <section class="row align-items-center mb-5">
+        <div class="col-md-6 order-mobile-2">
+          <div class="p-4 course-section">
+            <div class="info">
+              <h3>Digital & Online Business</h3>
 
-         </div>
-  <main class="container my-5" id="courses" style="position: relative; top: -32px;">
-    <!-- Row 1: Left content, right image -->
-    <section class="row align-items-center mb-5">
-      <div class="col-md-6 order-mobile-2">
-        <div class="p-4 course-section">
-          <div class="info">
-            
-            <h3>Lorem ipsum dolor sit amet.</h3>
-            <p class="lead">Deep dive into ES6+, asynchronous patterns, and performance optimization. Project-focused with real-world examples. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium corrupti ratione qui. Velit cupiditate est voluptate magnam sed, mollitia itaque minima quam odio nesciunt veritatis. Repellat voluptates atque nihil sed! Quod dolorem, similique ex quas architecto inventore. Aliquid eius voluptatem  quis reprehenderit! Aspernatur, dolores fugiat.</p>
-            <p class="duration">⏱ Duration: 6 Weeks (Total 12 Lectures)</p>
-            <div class="features">
-              <div class="feature"><div class="dot"></div><div>Hands-on projects</div></div>
-              <div class="feature"><div class="dot"></div><div>Certificate</div></div>
-            </div>
-            <div class="mt-3">
-              <a class="btn btn-primary me-2" href="#">Enroll now</a>
-              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#jsScheduleModal">View schedule</button>
+              <ul class="lead list-unstyled custom-points">
+                <li>
+                  <div class="left"><span class="dot"></span> Affiliate
+                    Marketing Mastery </div>
+                  <div class="right"><span class="badge-pill">3 Week · 6
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Personal Branding
+                    & Monetization </div>
+                  <div class="right"><span class="badge-pill">2 Week · 3
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Digital Course
+                    Creation Blueprint </div>
+                  <div class="right"><span class="badge-pill">3 Weeks · 6
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> YouTube Automation
+                    & Faceless Channel Business </div>
+                  <div class="right"><span class="badge-pill">1 Week · 2
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Freelancing
+                    Business Setup </div>
+                  <div class="right"><span class="badge-pill">4 Week · 7
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Social Media
+                    Growth & Management Agency </div>
+                  <div class="right"><span class="badge-pill">1 Week · 3
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> E-commerce
+                    Dropshipping & D2C Branding </div>
+                  <div class="right"><span class="badge-pill">7 Week · 13
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Podcast & Voice
+                    Brand Business </div>
+                  <div class="right"><span class="badge-pill">3 Week · 3
+                      Videos</span></div>
+                </li>
+              </ul>
+
+              <p class="duration">⏱ Duration: 24 Weeks (Total 43 Lectures)</p>
+
+              <div class="features">
+                <div class="feature"><i
+                    class="fas fa-laptop-code icon"></i><div>Hands-on
+                    Projects</div></div>
+                <div class="feature"><i
+                    class="fas fa-certificate icon"></i><div>Certificate</div></div>
+                <div class="feature"><i
+                    class="fas fa-briefcase icon"></i><div>Portfolio
+                    Project</div></div>
+                <div class="feature"><i
+                    class="fas fa-comments icon"></i><div>Live
+                    Critiques</div></div>
+                <div class="feature"><i
+                    class="fab fa-google icon"></i><div>Google
+                    Certificate</div></div>
+                <div class="feature"><i
+                    class="fab fa-amazon icon"></i><div>Amazon</div></div>
+                <div class="feature"><i
+                    class="fab fa-microsoft icon"></i><div>Microsoft</div></div>
+                <div class="feature"><i
+                    class="fab fa-flipboard icon"></i><div>Flipkart</div></div>
+                <div class="feature"><i
+                    class="fas fa-graduation-cap icon"></i><div>Unacademy</div></div>
+              </div>
+
+              <div class="mt-3">
+                <a class="btn btn-primary me-2"
+                  href="https://vandvagro.vandvagro.com/Auth/UserRegistration">Enroll
+                  now</a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
-        <img src="image/image1.jpeg" class="course-img" alt="JavaScript">
-      </div>
-    </section>
 
-    <!-- Row 2: Left image, right content -->
-    <section class="row align-items-center mb-5">
-      <div class="col-md-6 order-mobile-1">
-        <img src="image/image1.jpeg" class="course-img" alt="UI UX">
-      </div>
-      <div class="col-md-6 mt-4 mt-md-0 order-mobile-2">
-        <div class="p-4 course-section">
-          <div class="info">
-           
-            <h3>Pro &amp; Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
-            <p class="lead">Learn user research, wireframing, and visual design. Build a complete portfolio-ready project. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure magnam nihil dolores non perspiciatis aliquam vero deleniti labore nam facere corrupti obcaecati, tenetur recusandae quos quam sapiente ullam ea perferendis ut nesciunt at distinctio repudiandae. At distinctio suscipit obcaecati nihil non officiis.</p>
-            <p class="duration">⏱ Duration: 8 Weeks (Total 16 Lectures)</p>
-            <div class="features">
-              <div class="feature"><div class="dot"></div><div>Portfolio project</div></div>
-              <div class="feature"><div class="dot"></div><div>Live critiques</div></div>
-            </div>
-            <div class="mt-3">
-              <a class="btn btn-primary me-2" href="#">Join class</a>
-              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#scheduleModal">View schedule</button>
-            </div>
-          </div>
+        <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
+          <img src="image/Digital & Online Business.png" class="course-img"
+            alt="JavaScript">
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- next page create the page  -->
-     <section class="row align-items-center mb-5">
-      <div class="col-md-6 order-mobile-2">
-        <div class="p-4 course-section">
-          <div class="info">
-            
-            <h3>Lorem ipsum dolor sit amet.</h3>
-            <p class="lead">Deep dive into ES6+, asynchronous patterns, and performance optimization. Project-focused with real-world examples. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium corrupti ratione qui. Velit cupiditate est voluptate magnam sed, mollitia itaque minima quam odio nesciunt veritatis. Repellat voluptates atque nihil sed! Quod dolorem, similique ex quas architecto inventore. Aliquid eius voluptatem  quis reprehenderit! Aspernatur, dolores fugiat.</p>
-            <p class="duration">⏱ Duration: 6 Weeks (Total 12 Lectures)</p>
-            <div class="features">
-              <div class="feature"><div class="dot"></div><div>Hands-on projects</div></div>
-              <div class="feature"><div class="dot"></div><div>Certificate</div></div>
-            </div>
-            <div class="mt-3">
-              <a class="btn btn-primary me-2" href="#">Enroll now</a>
-              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#jsScheduleModal">View schedule</button>
-            </div>
-          </div>
+      <!-- Row 2: Left image, right content -->
+      <section class="row align-items-center mb-5">
+        <div class="col-md-6 order-mobile-1">
+          <img src="image/Finance, Trading & Investment.png" class="course-img"
+            alt="UI UX">
         </div>
-      </div>
-      <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
-        <img src="image/image1.jpeg" class="course-img" alt="JavaScript">
-      </div>
-    </section>   
+        <div class="col-md-6 mt-4 mt-md-0 order-mobile-2">
+          <div class="p-4 course-section">
+            <div class="info">
 
-    <section class="row align-items-center mb-5">
-      <div class="col-md-6">
-        <img src="image/image1.jpeg" class="course-img" alt="UI UX">
-      </div>
-      <div class="col-md-6 mt-4 mt-md-0">
-        <div class="p-4 course-section">
-          <div class="info">
-           
-            <h3>Pro &amp; Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
-            <p class="lead">Learn user research, wireframing, and visual design. Build a complete portfolio-ready project. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure magnam nihil dolores non perspiciatis aliquam vero deleniti labore nam facere corrupti obcaecati, tenetur recusandae quos quam sapiente ullam ea perferendis ut nesciunt at distinctio repudiandae. At distinctio suscipit obcaecati nihil non officiis.</p>
-            <p class="duration">⏱ Duration: 8 Weeks (Total 16 Lectures)</p>
-            <div class="features">
-              <div class="feature"><div class="dot"></div><div>Portfolio project</div></div>
-              <div class="feature"><div class="dot"></div><div>Live critiques</div></div>
-            </div>
-            <div class="mt-3">
-              <a class="btn btn-primary me-2" href="#">Join class</a>
-              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#scheduleModal">View schedule</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section> 
+              <h3>Finance, Trading & Investment</h3>
+              <ul class="lead list-unstyled custom-points">
+                <li>
+                  <div class="left"><span class="dot"></span> Stock Market –
+                    Beginner to Pro </div>
+                  <div class="right"><span class="badge-pill">5 Week · 15
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Crypto, Web3 &
+                    Token Business Models </div>
+                  <div class="right"><span class="badge-pill">3 Week · 9
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Personal Finance
+                    Coaching Setup </div>
+                  <div class="right"><span class="badge-pill">4 Weeks · 9
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Crowdfunding &
+                    Startup Investment Basics </div>
+                  <div class="right"><span class="badge-pill">2 Week · 6
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Passive Income
+                    Ecosystems </div>
+                  <div class="right"><span class="badge-pill">1 Week · 3
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Credit Management
+                    & Loan Affiliate Business </div>
+                  <div class="right"><span class="badge-pill">1 Week · 3
+                      Videos</span></div>
+                </li>
 
+              </ul>
+              <p class="duration">⏱ Duration: 16 Weeks (Total 45 Lectures)</p>
+              <div class="features">
+                <div class="feature"><i
+                    class="fas fa-laptop-code icon"></i><div>Hands-on
+                    Projects</div></div>
+                <div class="feature"><i
+                    class="fas fa-certificate icon"></i><div>Certificate</div></div>
+                <div class="feature"><i
+                    class="fas fa-briefcase icon"></i><div>Portfolio
+                    Project</div></div>
+                <div class="feature"><i
+                    class="fas fa-comments icon"></i><div>Live
+                    Critiques</div></div>
+                <div class="feature"><i
+                    class="fab fa-google icon"></i><div>Google
+                    Certificate</div></div>
+                <div class="feature"><i
+                    class="fab fa-amazon icon"></i><div>Amazon</div></div>
+                <div class="feature"><i
+                    class="fab fa-microsoft icon"></i><div>Microsoft</div></div>
+                <div class="feature"><i
+                    class="fab fa-flipboard icon"></i><div>Flipkart</div></div>
+                <div class="feature"><i
+                    class="fas fa-graduation-cap icon"></i><div>Unacademy</div></div>
+              </div>
 
-
-    <!-- next page genrate  here the point  -->
-
-    <section class="row align-items-center mb-5">
-      <div class="col-md-6 order-mobile-2 ">
-        <div class="p-4 course-section">
-          <div class="info">
-            
-            <h3>Lorem ipsum dolor sit amet.</h3>
-            <p class="lead">Deep dive into ES6+, asynchronous patterns, and performance optimization. Project-focused with real-world examples. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium corrupti ratione qui. Velit cupiditate est voluptate magnam sed, mollitia itaque minima quam odio nesciunt veritatis. Repellat voluptates atque nihil sed! Quod dolorem, similique ex quas architecto inventore. Aliquid eius voluptatem  quis reprehenderit! Aspernatur, dolores fugiat.</p>
-            <p class="duration">⏱ Duration: 6 Weeks (Total 12 Lectures)</p>
-            <div class="features">
-              <div class="feature"><div class="dot"></div><div>Hands-on projects</div></div>
-              <div class="feature"><div class="dot"></div><div>Certificate</div></div>
-            </div>
-            <div class="mt-3">
-              <a class="btn btn-primary me-2" href="#">Enroll now</a>
-              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#jsScheduleModal">View schedule</button>
+              <div class="mt-3">
+                <a class="btn btn-primary me-2"
+                  href="https://vandvagro.vandvagro.com/Auth/UserRegistration">Enroll
+                  now</a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
-        <img src="image/image1.jpeg" class="course-img" alt="JavaScript">
-      </div>
-    </section>
+      </section>
 
-    <!-- Row 2: Left image, right content -->
-    <section class="row align-items-center mb-5">
-      <div class="col-md-6">
-        <img src="image/image1.jpeg" class="course-img" alt="UI UX">
-      </div>
-      <div class="col-md-6 mt-4 mt-md-0">
-        <div class="p-4 course-section">    
-          <div class="info">
-           
-            <h3>Pro &amp; Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
-            <p class="lead">Learn user research, wireframing, and visual design. Build a complete portfolio-ready project. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure magnam nihil dolores non perspiciatis aliquam vero deleniti labore nam facere corrupti obcaecati, tenetur recusandae quos quam sapiente ullam ea perferendis ut nesciunt at distinctio repudiandae. At distinctio suscipit obcaecati nihil non officiis.</p>
-            <p class="duration">⏱ Duration: 8 Weeks (Total 16 Lectures)</p>
-            <div class="features">
-              <div class="feature"><div class="dot"></div><div>Portfolio project</div></div>
-              <div class="feature"><div class="dot"></div><div>Live critiques</div></div>
-            </div>
-            <div class="mt-3">
-              <a class="btn btn-primary me-2" href="#">Join class</a>
-              <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#scheduleModal">View schedule</button>
+      <!-- next page create the page  -->
+      <section class="row align-items-center mb-5">
+        <div class="col-md-6 order-mobile-2">
+          <div class="p-4 course-section">
+            <div class="info">
+
+              <h3>Business, Sales & Consulting.</h3>
+              <ul class="lead list-unstyled custom-points">
+                <li>
+                  <div class="left"><span class="dot"></span> Business
+                    Consulting as a Service </div>
+                  <div class="right"><span class="badge-pill">6 Week · 10
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Sales Funnel & CRM
+                    Automation Mastery </div>
+                  <div class="right"><span class="badge-pill">4 Week · 7
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Franchise Model
+                    Building & Management </div>
+                  <div class="right"><span class="badge-pill">7 Weeks · 8
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Lead Generation &
+                    Appointment-Setting Agency </div>
+                  <div class="right"><span class="badge-pill">4 Week · 5
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Freelancing
+                    Business Setup </div>
+                  <div class="right"><span class="badge-pill">9 Week · 7
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Influencer
+                    Marketing & Collaboration Management </div>
+                  <div class="right"><span class="badge-pill">12 Week · 13
+                      Videos</span></div>
+                </li>
+
+              </ul>
+              <p class="duration">⏱ Duration: 42 Weeks (Total 50 Lectures)</p>
+              <div class="features">
+                <div class="feature"><i
+                    class="fas fa-laptop-code icon"></i><div>Hands-on
+                    Projects</div></div>
+                <div class="feature"><i
+                    class="fas fa-certificate icon"></i><div>Certificate</div></div>
+                <div class="feature"><i
+                    class="fas fa-briefcase icon"></i><div>Portfolio
+                    Project</div></div>
+                <div class="feature"><i
+                    class="fas fa-comments icon"></i><div>Live
+                    Critiques</div></div>
+                <div class="feature"><i
+                    class="fab fa-google icon"></i><div>Google
+                    Certificate</div></div>
+                <div class="feature"><i
+                    class="fab fa-amazon icon"></i><div>Amazon</div></div>
+                <div class="feature"><i
+                    class="fab fa-microsoft icon"></i><div>Microsoft</div></div>
+                <div class="feature"><i
+                    class="fab fa-flipboard icon"></i><div>Flipkart</div></div>
+                <div class="feature"><i
+                    class="fas fa-graduation-cap icon"></i><div>Unacademy</div></div>
+              </div>
+
+              <div class="mt-3">
+                <a class="btn btn-primary me-2"
+                  href="https://vandvagro.vandvagro.com/Auth/UserRegistration">Enroll
+                  now</a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Modal for JavaScript Schedule -->
-  <div class="modal fade" id="jsScheduleModal" tabindex="-1" aria-labelledby="jsScheduleModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="jsScheduleModalLabel">Advanced JavaScript Course Schedule</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
+          <img src="image/Business, Sales & Consulting.png" class="course-img"
+            alt="JavaScript">
         </div>
-        <div class="modal-body">
-          <ul class="list-group list-group-flush">
-            <li class="list-group-item">Lecture 1: ES6+ Syntax Deep Dive</li>
-            <li class="list-group-item">Lecture 2: Async/Await & Promises</li>
-            <li class="list-group-item">Lecture 3: DOM Manipulation Techniques</li>
-            <li class="list-group-item">Lecture 4: Fetch API & Axios</li>
-            <li class="list-group-item">Lecture 5: Modules & Bundlers</li>
-            <li class="list-group-item">Lecture 6: Debugging & Performance</li>
-            <li class="list-group-item">Lecture 7: Final Project Workshop</li>
-          </ul>
+      </section>
+
+      <section class="row align-items-center mb-5">
+        <div class="col-md-6">
+          <img src="image/Technology & AI Applications.png" class="course-img"
+            alt="UI UX">
         </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <div class="col-md-6 mt-4 mt-md-0">
+          <div class="p-4 course-section">
+            <div class="info">
+
+              <h3>Technology & AI Applications</h3>
+              <ul class="lead list-unstyled custom-points">
+                <li>
+                  <div class="left"><span class="dot"></span> AI Tools for
+                    Entrepreneurs </div>
+                  <div class="right"><span class="badge-pill">1 Week · 3
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> No-Code App &
+                    Website Building </div>
+                  <div class="right"><span class="badge-pill">5 Week · 8
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Automation with
+                    Zapier, Make & APIs </div>
+                  <div class="right"><span class="badge-pill">12 Weeks · 14
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Chatbot Agency
+                    Setup </div>
+                  <div class="right"><span class="badge-pill">10 Week · 12
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Data Analytics for
+                    Business Owners </div>
+                  <div class="right"><span class="badge-pill">4 Week · 3
+                      Videos</span></div>
+                </li>
+
+              </ul>
+              <p class="duration">⏱ Duration: 32 Weeks (Total 40 Lectures)</p>
+              <div class="features">
+                <div class="feature"><i
+                    class="fas fa-laptop-code icon"></i><div>Hands-on
+                    Projects</div></div>
+                <div class="feature"><i
+                    class="fas fa-certificate icon"></i><div>Certificate</div></div>
+                <div class="feature"><i
+                    class="fas fa-briefcase icon"></i><div>Portfolio
+                    Project</div></div>
+                <div class="feature"><i
+                    class="fas fa-comments icon"></i><div>Live
+                    Critiques</div></div>
+                <div class="feature"><i
+                    class="fab fa-google icon"></i><div>Google
+                    Certificate</div></div>
+                <div class="feature"><i
+                    class="fab fa-amazon icon"></i><div>Amazon</div></div>
+                <div class="feature"><i
+                    class="fab fa-microsoft icon"></i><div>Microsoft</div></div>
+                <div class="feature"><i
+                    class="fab fa-flipboard icon"></i><div>Flipkart</div></div>
+                <div class="feature"><i
+                    class="fas fa-graduation-cap icon"></i><div>Unacademy</div></div>
+              </div>
+
+              <div class="mt-3">
+                <a class="btn btn-primary me-2"
+                  href="https://vandvagro.vandvagro.com/Auth/UserRegistration">Enroll
+                  now</a>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
-  </div>
+      </section>
 
-  <!-- Modal for UI/UX Schedule -->
-  <div class="modal fade" id="scheduleModal" tabindex="-1" aria-labelledby="scheduleModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="scheduleModalLabel">UI &amp; UX Design Course Schedule</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      <!-- next page genrate  here the point  -->
+
+      <section class="row align-items-center mb-5">
+        <div class="col-md-6 order-mobile-2 ">
+          <div class="p-4 course-section">
+            <div class="info">
+
+              <h3>Agriculture, Sustainability & Green Business</h3>
+              <ul class="lead list-unstyled custom-points">
+                <li>
+                  <div class="left"><span class="dot"></span> Urban Farming &
+                    Hydroponic Business </div>
+                  <div class="right"><span class="badge-pill">5 Week · 3
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Agri-Tech Startups
+                    & Rural E-Commerce </div>
+                  <div class="right"><span class="badge-pill">7 Week · 3
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Organic Brand
+                    Creation & Packaging </div>
+                  <div class="right"><span class="badge-pill">2 Weeks · 4
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Agri-Affiliate &
+                    Commodity Market Basics </div>
+                  <div class="right"><span class="badge-pill">1 Week · 2
+                      Videos</span></div>
+                </li>
+
+              </ul>
+              <p class="duration">⏱ Duration: 15 Weeks (Total 12 Lectures)</p>
+              <div class="features">
+                <div class="feature"><i
+                    class="fas fa-laptop-code icon"></i><div>Hands-on
+                    Projects</div></div>
+                <div class="feature"><i
+                    class="fas fa-certificate icon"></i><div>Certificate</div></div>
+                <div class="feature"><i
+                    class="fas fa-briefcase icon"></i><div>Portfolio
+                    Project</div></div>
+                <div class="feature"><i
+                    class="fas fa-comments icon"></i><div>Live
+                    Critiques</div></div>
+                <div class="feature"><i
+                    class="fab fa-google icon"></i><div>Google
+                    Certificate</div></div>
+                <div class="feature"><i
+                    class="fab fa-amazon icon"></i><div>Amazon</div></div>
+                <div class="feature"><i
+                    class="fab fa-microsoft icon"></i><div>Microsoft</div></div>
+                <div class="feature"><i
+                    class="fab fa-flipboard icon"></i><div>Flipkart</div></div>
+                <div class="feature"><i
+                    class="fas fa-graduation-cap icon"></i><div>Unacademy</div></div>
+              </div>
+
+              <div class="mt-3">
+                <a class="btn btn-primary me-2"
+                  href="https://vandvagro.vandvagro.com/Auth/UserRegistration">Enroll
+                  now</a>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="modal-body">
-          <ul class="list-group list-group-flush">
-            <li class="list-group-item">Lecture 1: Introduction to Design Thinking</li>
-            <li class="list-group-item">Lecture 2: User Research & Personas</li>
-            <li class="list-group-item">Lecture 3: Wireframing Basics</li>
-            <li class="list-group-item">Lecture 4: Visual Design Principles</li>
-            <li class="list-group-item">Lecture 5: Prototyping in Figma</li>
-            <li class="list-group-item">Lecture 6: Usability Testing</li>
-            <li class="list-group-item">Lecture 7: Portfolio Preparation</li>
-          </ul>
+        <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
+          <img src="image/Agriculture, Sustainability & Green Business.png"
+            class="course-img" alt="JavaScript">
         </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </section>
+
+      <!-- Row 2: Left image, right content -->
+      <section class="row align-items-center mb-5">
+        <div class="col-md-6">
+          <img src="image/Creative & Service-Based Entrepreneurship.png"
+            class="course-img" alt="UI UX">
         </div>
-      </div>
-    </div>
-  </div>
+        <div class="col-md-6 mt-4 mt-md-0">
+          <div class="p-4 course-section">
+            <div class="info">
 
-   <footer class="vv-footer" style="background-image: url(./image/bgimage1.png);">
-  <!-- CTA -->
-  <div class="vv-cta">
-    <h2 style="color: white; font-weight: 700;">Ready to grow with us?</h2>
-    <p style="color: white;">If you're interested in learning, earning, and transforming your future with V&V, one of our advisors will guide you.</p>
-    <a href="#get-started" class="vv-btn" style="color: white;">Get started</a>
-  </div>
+              <h3>Creative & Service-Based Entrepreneurship</h3>
+              <ul class="lead list-unstyled custom-points">
+                <li>
+                  <div class="left"><span class="dot"></span> Graphic Design &
+                    Branding Agency Setup </div>
+                  <div class="right"><span class="badge-pill">3 Week · 12
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Photography,
+                    Videography & Studio Business </div>
+                  <div class="right"><span class="badge-pill">2 Week · 10
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Fashion & Boutique
+                    Brand Setup </div>
+                  <div class="right"><span class="badge-pill">4 Weeks · 5
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Event Management &
+                    Influencer-Driven Launches</div>
+                  <div class="right"><span class="badge-pill">2 Week · 8
+                      Videos</span></div>
+                </li>
 
-  <!-- Footer content -->
-  <div class="vv-wrap">
-    <div class="col brand">
-      <img src="./image/logo.png" alt="" style="width: 100px; height: 50px;">
-    </div>
+              </ul>
+              <p class="duration">⏱ Duration: 11 Weeks (Total 35 Lectures)</p>
+              <div class="features">
+                <div class="feature"><i
+                    class="fas fa-laptop-code icon"></i><div>Hands-on
+                    Projects</div></div>
+                <div class="feature"><i
+                    class="fas fa-certificate icon"></i><div>Certificate</div></div>
+                <div class="feature"><i
+                    class="fas fa-briefcase icon"></i><div>Portfolio
+                    Project</div></div>
+                <div class="feature"><i
+                    class="fas fa-comments icon"></i><div>Live
+                    Critiques</div></div>
+                <div class="feature"><i
+                    class="fab fa-google icon"></i><div>Google
+                    Certificate</div></div>
+                <div class="feature"><i
+                    class="fab fa-amazon icon"></i><div>Amazon</div></div>
+                <div class="feature"><i
+                    class="fab fa-microsoft icon"></i><div>Microsoft</div></div>
+                <div class="feature"><i
+                    class="fab fa-flipboard icon"></i><div>Flipkart</div></div>
+                <div class="feature"><i
+                    class="fas fa-graduation-cap icon"></i><div>Unacademy</div></div>
+              </div>
 
-    <div class="col">
-      <h4>COURSES</h4>
-      <ul>
-        <li><a href="#" style="font-size: 14.5px;">Entrepreneur Lite</a></li>
-        <li><a href="#"style="font-size: 14.5px;">Entrepreneur Pro</a></li>
-        <li><a href="#"style="font-size: 14.5px;">Mega Entrepreneur</a></li>
-      </ul>
-    </div>
+              <div class="mt-3">
+                <a class="btn btn-primary me-2"
+                  href="https://vandvagro.vandvagro.com/Auth/UserRegistration">Enroll
+                  now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-    <div class="col">
-      <h4>ABOUT</h4>
-      <ul>
-        <li><a href="about.html"style="font-size: 14.5px;">About Us</a></li>
-        <li><a href="#"style="font-size: 14.5px;">Our Mission</a></li>
-        <li><a href="#"style="font-size: 14.5px;">Our Story</a></li>
-        <li><a href="#"style="font-size: 14.5px;">Careers</a></li>
-        <li><a href="#"style="font-size: 14.5px; ">India–Russia Collaboration</a></li>
-      </ul>
-    </div>
+      <section class="row align-items-center mb-5">
+        <div class="col-md-6 order-mobile-2 ">
+          <div class="p-4 course-section">
+            <div class="info">
 
-    <div class="col">
-      <h4>SUPPORT</h4>
-      <ul>
-        <li><a href="#"style="font-size: 14.5px;">FAQs</a></li>
-        <li><a href="#"style="font-size: 14.5px;">Contact Us</a></li> 
-        <li><a href="https://vandvagro.vandvagro.com/Auth/UserLogin"style="font-size: 14.5px;">Student Login</a></li>
-      </ul>
-    </div>
+              <h3>Education & Coaching Economy</h3>
+              <ul class="lead list-unstyled custom-points">
+                <li>
+                  <div class="left"><span class="dot"></span> Online Coaching &
+                    Webinar Business Setup </div>
+                  <div class="right"><span class="badge-pill">2 Week · 3
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> Skill-to-Income
+                    Model for Educators </div>
+                  <div class="right"><span class="badge-pill">1 Week · 5
+                      Videos</span></div>
+                </li>
+                <li>
+                  <div class="left"><span class="dot"></span> EdTech & Learning
+                    Hub Franchise Development </div>
+                  <div class="right"><span class="badge-pill">3 Weeks · 4
+                      Videos</span></div>
+                </li>
 
-    <div class="col">
-      <h4>LEGAL</h4>
-      <ul>
-        <li><a href="updatep.html"style="font-size: 14.5px;white-space:nowrap; ">Terms &amp; Conditions</a></li>
-         <li><a href="disclemer.html"style="font-size: 14.5px;">Disclaimer</a></li>
-          <li><a href="licence.html"style="font-size: 14.5px;">End User License</a></li>
-           <li><a href="refund.html"style="font-size: 14.5px;">Refund</a></li>
-      </ul>
-    </div>
+              </ul>
+              <p class="duration">⏱ Duration: 6 Weeks (Total 12 Lectures)</p>
+              <div class="features">
+                <div class="feature"><i
+                    class="fas fa-laptop-code icon"></i><div>Hands-on
+                    Projects</div></div>
+                <div class="feature"><i
+                    class="fas fa-certificate icon"></i><div>Certificate</div></div>
+                <div class="feature"><i
+                    class="fas fa-briefcase icon"></i><div>Portfolio
+                    Project</div></div>
+                <div class="feature"><i
+                    class="fas fa-comments icon"></i><div>Live
+                    Critiques</div></div>
+                <div class="feature"><i
+                    class="fab fa-google icon"></i><div>Google
+                    Certificate</div></div>
+                <div class="feature"><i
+                    class="fab fa-amazon icon"></i><div>Amazon</div></div>
+                <div class="feature"><i
+                    class="fab fa-microsoft icon"></i><div>Microsoft</div></div>
+                <div class="feature"><i
+                    class="fab fa-flipboard icon"></i><div>Flipkart</div></div>
+                <div class="feature"><i
+                    class="fas fa-graduation-cap icon"></i><div>Unacademy</div></div>
+              </div>
 
-    <div class="col social">
-      <h4>FOLLOW US</h4>
-      <div class="icons">
-        <a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
-        <a aria-label="X" href="#"><i class="fa-brands fa-x-twitter"></i></a>
-        <a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
-        <a aria-label="LinkedIn" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-      </div>
-    </div>
-  </div>
+              <div class="mt-3">
+                <a class="btn btn-primary me-2"
+                  href="https://vandvagro.vandvagro.com/Auth/UserRegistration">Enroll
+                  now</a>
 
-  <div class="vv-copy" style="color: white;">© 2025 V&V Agro Global LLP. All rights reserved</div>
-</footer>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 mt-4 mt-md-0 order-mobile-1">
+          <img src="image/Education & Coaching Economy.png" class="course-img"
+            alt="JavaScript">
+        </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+      </main>
+
+      <!-- Modal for JavaScript Schedule -->
+
+      <!-- Modal for UI/UX Schedule -->
+
+      <footer class="vv-footer"
+        style="background-image: url(./image/bgimage1.png);">
+        <!-- CTA -->
+        <div class="vv-cta">
+          <h2 style="color: white; font-weight: 700;">Ready to grow with
+            us?</h2>
+          <p style="color: white;">If you're interested in learning, earning,
+            and transforming your future with V&V, one of our advisors will
+            guide you.</p>
+          <a href="#get-started" class="vv-btn" style="color: white;">Get
+            started</a>
+        </div>
+
+        <!-- Footer content -->
+        <div class="vv-wrap">
+          <div class="col brand">
+            <img src="./image/logo.png" alt style="width: 100px; height: 50px;">
+          </div>
+
+          <div class="col">
+            <h4>COURSES</h4>
+            <ul>
+              <li><a href="#" style="font-size: 14.5px;">Entrepreneur
+                  Lite</a></li>
+              <li><a href="#" style="font-size: 14.5px;">Entrepreneur
+                  Pro</a></li>
+              <li><a href="#" style="font-size: 14.5px;">Mega
+                  Entrepreneur</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h4>ABOUT</h4>
+            <ul>
+              <li><a href="about.html" style="font-size: 14.5px;">About
+                  Us</a></li>
+              <li><a href="#" style="font-size: 14.5px;">Our Mission</a></li>
+              <li><a href="#" style="font-size: 14.5px;">Our Story</a></li>
+              <li><a href="#" style="font-size: 14.5px;">Careers</a></li>
+              <li><a href="#" style="font-size: 14.5px; ">India–Russia
+                  Collaboration</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h4>SUPPORT</h4>
+            <ul>
+              <li><a href="#" style="font-size: 14.5px;">FAQs</a></li>
+              <li><a href="#" style="font-size: 14.5px;">Contact Us</a></li>
+              <li><a href="https://vandvagro.vandvagro.com/Auth/UserLogin"
+                  style="font-size: 14.5px;">Student Login</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h4>LEGAL</h4>
+            <ul>
+              <li><a href="updatep.html"
+                  style="font-size: 14.5px;white-space:nowrap; ">Terms &amp;
+                  Conditions</a></li>
+              <li><a href="disclemer.html"
+                  style="font-size: 14.5px;">Disclaimer</a></li>
+              <li><a href="licence.html" style="font-size: 14.5px;">End User
+                  License</a></li>
+              <li><a href="refund.html"
+                  style="font-size: 14.5px;">Refund</a></li>
+            </ul>
+          </div>
+
+          <div class="col social">
+            <h4>FOLLOW US</h4>
+            <div class="icons">
+              <a aria-label="Facebook" href="#"><i
+                  class="fa-brands fa-facebook-f"></i></a>
+              <a aria-label="X" href="#"><i
+                  class="fa-brands fa-x-twitter"></i></a>
+              <a aria-label="Instagram" href="#"><i
+                  class="fa-brands fa-instagram"></i></a>
+              <a aria-label="LinkedIn" href="#"><i
+                  class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="vv-copy" style="color: white;">© 2025 V&V Agro Global LLP.
+          All rights reserved</div>
+      </footer>
+
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+  </html>
